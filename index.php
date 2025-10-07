@@ -90,24 +90,7 @@ $travel_cost = ($distance / $fuel_consumption) * $fuel_price;
 <head>
   <meta charset="UTF-8">
   <title>PHP Exercises</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background: #f4f4f9;
-      color: #333;
-      margin: 40px;
-    }
-    section {
-      background: #fff;
-      padding: 20px;
-      margin-bottom: 20px;
-      border-radius: 8px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-    }
-    h2 { color: #007acc; }
-    ul { list-style: none; padding: 0; }
-    li { margin: 5px 0; }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
